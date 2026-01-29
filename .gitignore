@@ -1,0 +1,13 @@
+# Gradle
+**/.gradle/
+**/build/
+
+# Java build outputs
+**/bin/
+**/*.class
+**/*.jar
+
+# IDE
+**/.idea/
+**/.vscode/
+**/*.iml
